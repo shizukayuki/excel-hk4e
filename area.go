@@ -33,6 +33,6 @@ type ExploreAreaTotalExp struct {
 
 func FindWorldArea(id uint32) *WorldArea {
 	return Find(WorldAreaConfigData, func(v *WorldArea) bool {
-		return v.AreaID1 == id
+		return v.AreaID1 == id && v.AreaID2 == 0
 	})
 }
